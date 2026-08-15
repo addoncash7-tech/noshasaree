@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nosha Studio — Ethnic &amp; Indo-Western Women's Wear, Vadodara</title>
+<meta name="description" content="Nosha Studio, Vadodara — a personalised shopping experience for sarees, indo-western wear, kurta sets and bridal edits. Visit us in Ellorapark or shop over WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --maroon:#3B0F1F;
+    --maroon-deep:#280A15;
+    --maroon-soft:#521731;
+    --gold:#C89B3C;
+    --gold-light:#E8C97A;
+    --rose:#B23A63;
+    --ivory:#FBF4E8;
+    --ivory-dim:#F2E9D8;
+    --ink:#241318;
+    --ink-soft:#6B5560;
+    --shadow: 0 20px 50px rgba(40,10,21,0.18);
+    --ease: cubic-bezier(.4,0,.2,1);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--ivory);
+    color:var(--ink);
+    font-family:'Work Sans',sans-serif;
+    font-weight:400;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{
+    font-family:'Cormorant Garamond',serif;
+    margin:0;
+    font-weight:600;
+    color:var(--maroon);
+    letter-spacing:.2px;
+  }
+  p{margin:0;}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .eyebrow{
+    font-size:.72rem;
+    letter-spacing:.32em;
+    text-transform:uppercase;
+    font-weight:600;
+    color:var(--rose);
+  }
+  .wrap{
+    max-width:1200px;
+    margin:0 auto;
+    padding:0 32px;
+  }
+  ::selection{background:var(--gold-light);color:var(--maroon-deep);}
+  :focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
+
+  /* ---------- paisley border (signature motif) ---------- */
+  .zari-border{
+    height:26px;
+    width:100%;
+    background-repeat:repeat-x;
+    background-size:52px 26px;
+    background-position:center;
+  }
+  .zari-border.on-maroon{
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='52' height='26' viewBox='0 0 52 26'%3E%3Cpath d='M26 4c6 0 8 5 5 9-2 3-6 3-7 7-1 3 2 5 5 5 5 0 9-4 9-9' fill='none' stroke='%23C89B3C' stroke-width='1.3'/%3E%3Ccircle cx='13' cy='13' r='1.4' fill='%23C89B3C'/%3E%3Ccircle cx='39' cy='13' r='1.4' fill='%23C89B3C'/%3E%3C/svg%3E");
+    background-color:var(--maroon);
+  }
+  .zari-border.on-ivory{
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='52' height='26' viewBox='0 0 52 26'%3E%3Cpath d='M26 4c6 0 8 5 5 9-2 3-6 3-7 7-1 3 2 5 5 5 5 0 9-4 9-9' fill='none' stroke='%23B23A63' stroke-width='1.3'/%3E%3Ccircle cx='13' cy='13' r='1.4' fill='%23B23A63'/%3E%3Ccircle cx='39' cy='13' r='1.4' fill='%23B23A63'/%3E%3C/svg%3E");
+    background-color:var(--ivory-dim);
+  }
+
+  /* ---------- top strip ---------- */
+  .top-strip{
+    background:var(--maroon-deep);
+    color:var(--gold-light);
+    font-size:.78rem;
+    letter-spacing:.03em;
+  }
+  .top-strip .wrap{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding-top:9px;
+    padding-bottom:9px;
+    gap:16px;
+    flex-wrap:wrap;
+  }
+  .top-strip a{opacity:.92;transition:opacity .2s var(--ease);}
+  .top-strip a:hover{opacity:1;color:var(--gold);}
+  .top-strip .socials{display:flex;gap:18px;}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,244,232,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(59,15,31,.08);
+    transition:box-shadow .3s var(--ease);
+  }
+  header.scrolled{box-shadow:0 6px 24px rgba(40,10,21,.08);}
+  nav{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:18px 0;
+  }
+  .logo{
+    font-family:'Cormorant Garamond',serif;
+    font-size:1.7rem;
+    font-weight:600;
+    color:var(--maroon);
+    letter-spacing:.03em;
+  }
+  .logo em{color:var(--rose);font-style:italic;}
+  .nav-links{
+    display:flex;gap:34px;list-style:none;margin:0;padding:0;
+    font-size:.92rem;font-weight:500;letter-spacing:.02em;
+  }
+  .nav-links a{
+    position:relative;padding:4px 0;color:var(--ink);
+  }
+  .nav-links a::after{
+    content:'';position:absolute;left:0;bottom:-2px;height:1.5px;width:0;
+    background:var(--rose);transition:width .25s var(--ease);
+  }
+  .nav-links a:hover::after{width:100%;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:12px 26px;
+    border-radius:2px;
+    font-size:.85rem;font-weight:600;letter-spacing:.04em;
+    text-transform:uppercase;
+    cursor:pointer;border:1px solid transparent;
+    transition:transform .25s var(--ease), box-shadow .25s var(--ease), background .25s var(--ease), color .25s var(--ease);
+  }
+  .btn-primary{background:var(--maroon);color:var(--ivory);}
+  .btn-primary:hover{background:var(--rose);transform:translateY(-2px);box-shadow:0 10px 22px rgba(178,58,99,.35);}
+  .btn-gold{background:var(--gold);color:var(--maroon-deep);}
+  .btn-gold:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 10px 22px rgba(200,155,60,.4);}
+  .btn-outline{border-color:var(--ivory);color:var(--ivory);background:transparent;}
+  .btn-outline:hover{background:var(--ivory);color:var(--maroon);}
+  .btn-outline-dark{border-color:var(--maroon);color:var(--maroon);background:transparent;}
+  .btn-outline-dark:hover{background:var(--maroon);color:var(--ivory);}
+  .nav-cta{display:flex;align-items:center;gap:16px;}
+  .menu-toggle{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px;}
+  .menu-toggle span{width:24px;height:2px;background:var(--maroon);}
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:linear-gradient(155deg,var(--maroon) 0%,var(--maroon-deep) 65%,#1c0710 100%);
+    color:var(--ivory);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero .wrap{
+    display:grid;
+    grid-template-columns:1.05fr .95fr;
+    gap:50px;
+    align-items:center;
+    padding-top:88px;
+    padding-bottom:70px;
+  }
+  .hero-copy .eyebrow{color:var(--gold-light);}
+  .hero-copy h1{
+    color:var(--ivory);
+    font-size:clamp(2.6rem,4.6vw,4rem);
+    line-height:1.05;
+    margin:18px 0 22px;
+  }
+  .hero-copy h1 i{color:var(--gold-light);font-weight:500;}
+  .hero-copy p.lead{
+    font-size:1.06rem;
+    color:#E9D9DE;
+    max-width:46ch;
+    margin-bottom:34px;
+  }
+  .hero-actions{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:38px;}
+  .hero-stats{display:flex;gap:38px;flex-wrap:wrap;}
+  .hero-stats div{border-left:2px solid var(--gold);padding-left:14px;}
+  .hero-stats strong{display:block;font-family:'Cormorant Garamond',serif;font-size:1.7rem;color:var(--gold-light);}
+  .hero-stats span{font-size:.76rem;letter-spacing:.05em;text-transform:uppercase;color:#CBAAB4;}
+
+  .hero-visual{position:relative;}
+  .hero-frame{
+    position:relative;
+    border:1px solid var(--gold);
+    padding:18px;
+  }
+  .hero-frame::before,.hero-frame::after{
+    content:'';position:absolute;width:26px;height:26px;
+    border:2px solid var(--gold-light);
+  }
+  .hero-frame::before{top:-10px;left:-10px;border-right:none;border-bottom:none;}
+  .hero-frame::after{bottom:-10px;right:-10px;border-left:none;border-top:none;}
+  .hero-frame img{aspect-ratio:4/5;object-fit:cover;width:100%;}
+  .hero-badge{
+    position:absolute;left:-24px;bottom:-24px;
+    background:var(--gold);color:var(--maroon-deep);
+    padding:16px 20px;
+    max-width:200px;
+    box-shadow:var(--shadow);
+    font-size:.82rem;
+    font-weight:600;
+  }
+  .hero-badge strong{display:block;font-family:'Cormorant Garamond',serif;font-size:1.5rem;}
+
+  /* ---------- marquee ---------- */
+  .marquee{
+    background:var(--gold);
+    color:var(--maroon-deep);
+    overflow:hidden;
+    white-space:nowrap;
+    padding:11px 0;
+    font-family:'Cormorant Garamond',serif;
+    font-size:1.05rem;
+    font-weight:600;
+    letter-spacing:.03em;
+  }
+  .marquee-track{display:inline-block;animation:scroll-left 28s linear infinite;}
+  .marquee span{margin:0 26px;}
+  @keyframes scroll-left{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+  /* ---------- section basics ---------- */
+  section{padding:96px 0;}
+  .section-head{max-width:640px;margin-bottom:56px;}
+  .section-head h2{font-size:clamp(2rem,3.4vw,2.7rem);margin-top:14px;}
+  .section-head p{margin-top:16px;color:var(--ink-soft);font-size:1.02rem;}
+  .center{text-align:center;margin-left:auto;margin-right:auto;}
+
+  /* ---------- about ---------- */
+  .about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center;}
+  .about-visual{position:relative;}
+  .about-visual img{width:100%;aspect-ratio:1/1.05;object-fit:cover;}
+  .about-visual .ring{
+    position:absolute;inset:-18px;
+    border:1px dashed var(--rose);
+    z-index:-1;
+  }
+  .about-copy .eyebrow{margin-bottom:14px;display:block;}
+  .about-copy h2{margin-bottom:20px;}
+  .about-copy p{color:var(--ink-soft);margin-bottom:16px;font-size:1.02rem;}
+  .about-list{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px;}
+  .about-list li{display:flex;gap:12px;align-items:flex-start;font-size:.96rem;}
+  .about-list li::before{
+    content:'';flex:none;width:9px;height:9px;margin-top:6px;
+    background:var(--rose);transform:rotate(45deg);
+  }
+
+  /* ---------- collections ---------- */
+  .collections{background:var(--ivory-dim);}
+  .collection-grid{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:24px;
+  }
+  .c-card{
+    position:relative;overflow:hidden;
+    aspect-ratio:3/4;
+    box-shadow:var(--shadow);
+    cursor:pointer;
+  }
+  .c-card img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease);}
+  .c-card:hover img{transform:scale(1.08);}
+  .c-card .overlay{
+    position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(40,10,21,0) 40%,rgba(40,10,21,.88) 100%);
+  }
+  .c-card .tag{
+    position:absolute;left:18px;bottom:18px;color:var(--ivory);
+  }
+  .c-card .tag .eyebrow{color:var(--gold-light);}
+  .c-card .tag h3{color:var(--ivory);font-size:1.5rem;margin-top:4px;}
+
+  /* ---------- gallery ---------- */
+  .gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(6,1fr);
+    grid-auto-rows:120px;
+    gap:6px;
+  }
+  .g-item{overflow:hidden;position:relative;}
+  .g-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease),filter .5s var(--ease);filter:saturate(1);}
+  .g-item:hover img{transform:scale(1.06);}
+  .g-item:nth-child(1){grid-column:span 2;grid-row:span 2;}
+  .g-item:nth-child(4){grid-column:span 2;grid-row:span 2;}
+  .g-item .ig-mark{
+    position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+    background:rgba(59,15,31,0);transition:background .3s var(--ease);
+  }
+  .g-item:hover .ig-mark{background:rgba(59,15,31,.45);}
+  .g-item .ig-mark svg{opacity:0;transform:scale(.7);transition:all .3s var(--ease);}
+  .g-item:hover .ig-mark svg{opacity:1;transform:scale(1);}
+  .gallery-foot{margin-top:28px;display:flex;justify-content:center;}
+
+  /* ---------- testimonials ---------- */
+  .testimonials{background:var(--maroon);color:var(--ivory);text-align:center;}
+  .testimonials .section-head{margin-left:auto;margin-right:auto;}
+  .testimonials .section-head h2{color:var(--ivory);}
+  .testimonials .section-head p{color:#D9C2C9;}
+  .t-track{
+    max-width:760px;margin:0 auto;min-height:180px;
+    position:relative;
+  }
+  .t-slide{
+    position:absolute;inset:0;opacity:0;transition:opacity .6s var(--ease);
+  }
+  .t-slide.active{opacity:1;position:relative;}
+  .t-slide p{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-style:italic;color:var(--ivory);line-height:1.5;}
+  .t-slide .who{margin-top:20px;color:var(--gold-light);font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;}
+  .t-dots{display:flex;gap:10px;justify-content:center;margin-top:32px;}
+  .t-dots button{width:8px;height:8px;border-radius:50%;border:none;background:#7a4b5c;cursor:pointer;padding:0;}
+  .t-dots button.active{background:var(--gold);}
+  .rating-badge{
+    display:inline-flex;align-items:center;gap:10px;
+    margin-top:44px;padding:12px 22px;border:1px solid var(--gold);
+  }
+  .rating-badge strong{font-family:'Cormorant Garamond',serif;font-size:1.4rem;color:var(--gold-light);}
+
+  /* ---------- visit / contact ---------- */
+  .visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;}
+  .visit-info .eyebrow{display:block;margin-bottom:14px;}
+  .visit-info h2{margin-bottom:26px;}
+  .info-row{display:flex;gap:16px;margin-bottom:26px;align-items:flex-start;}
+  .info-row .ic{
+    flex:none;width:42px;height:42px;border:1px solid var(--rose);
+    display:flex;align-items:center;justify-content:center;color:var(--rose);
+  }
+  .info-row h4{font-size:1.1rem;margin-bottom:4px;color:var(--maroon);}
+  .info-row p, .info-row a{color:var(--ink-soft);font-size:.95rem;}
+  .info-row a:hover{color:var(--rose);}
+  .map-frame{width:100%;height:100%;min-height:420px;border:1px solid rgba(59,15,31,.15);filter:sepia(.15) saturate(1.05);}
+
+  /* ---------- contact form ---------- */
+  .contact-form{background:var(--ivory-dim);}
+  .form-shell{
+    background:var(--ivory);
+    box-shadow:var(--shadow);
+    padding:52px;
+    display:grid;grid-template-columns:1fr 1fr;gap:28px;
+  }
+  .form-shell h2{grid-column:1/-1;}
+  .form-shell .sub{grid-column:1/-1;color:var(--ink-soft);margin-top:-10px;margin-bottom:6px;}
+  .field{display:flex;flex-direction:column;gap:8px;}
+  .field.full{grid-column:1/-1;}
+  .field label{font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:var(--maroon);font-weight:600;}
+  .field input, .field select, .field textarea{
+    border:none;border-bottom:1.5px solid rgba(59,15,31,.25);
+    background:transparent;padding:10px 2px;font-family:inherit;font-size:.98rem;color:var(--ink);
+    transition:border-color .2s var(--ease);
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{border-color:var(--rose);}
+  .field textarea{resize:vertical;min-height:90px;}
+  .field small.err{color:var(--rose);font-size:.78rem;min-height:14px;}
+  .form-submit{grid-column:1/-1;display:flex;align-items:center;gap:20px;flex-wrap:wrap;}
+  .form-note{font-size:.86rem;color:var(--ink-soft);}
+  #formStatus{grid-column:1/-1;display:none;padding:14px 18px;background:#EADFCB;border-left:3px solid var(--gold);font-size:.92rem;}
+  #formStatus.show{display:block;}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--maroon-deep);color:#CBAAB4;padding:64px 0 24px;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:44px;margin-bottom:48px;}
+  .foot-logo{font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:var(--ivory);margin-bottom:14px;}
+  .foot-grid p{font-size:.9rem;line-height:1.7;}
+  .foot-grid h5{color:var(--gold-light);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:18px;font-weight:600;font-family:'Work Sans',sans-serif;}
+  .foot-links{list-style:none;padding:0;margin:0;display:grid;gap:11px;font-size:.9rem;}
+  .foot-links a:hover{color:var(--gold-light);}
+  .foot-social{display:flex;gap:14px;margin-top:6px;}
+  .foot-social a{
+    width:38px;height:38px;border:1px solid #6a3548;display:flex;align-items:center;justify-content:center;
+    transition:border-color .2s var(--ease), color .2s var(--ease);
+  }
+  .foot-social a:hover{border-color:var(--gold);color:var(--gold-light);}
+  .foot-bottom{
+    border-top:1px solid rgba(203,170,180,.15);
+    padding-top:22px;
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
+    font-size:.8rem;
+  }
+
+  /* ---------- scroll reveal ---------- */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease), transform .7s var(--ease);}
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  /* ---------- back to top ---------- */
+  .to-top{
+    position:fixed;right:26px;bottom:26px;z-index:60;
+    width:48px;height:48px;border-radius:50%;
+    background:var(--maroon);color:var(--gold-light);
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:var(--shadow);cursor:pointer;border:none;
+    opacity:0;pointer-events:none;transition:opacity .3s var(--ease), transform .3s var(--ease);
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{transform:translateY(-4px);}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    .marquee-track{animation:none;}
+    .reveal{opacity:1;transform:none;transition:none;}
+  }
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1000px){
+    .hero .wrap{grid-template-columns:1fr;padding-top:52px;}
+    .hero-visual{order:-1;max-width:420px;}
+    .about .wrap{grid-template-columns:1fr;}
+    .about-visual{max-width:380px;margin:0 auto;}
+    .collection-grid{grid-template-columns:repeat(2,1fr);}
+    .visit .wrap{grid-template-columns:1fr;}
+    .form-shell{grid-template-columns:1fr;padding:34px 26px;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:760px){
+    .nav-links, .nav-cta .btn-outline-dark{display:none;}
+    .menu-toggle{display:flex;}
+    nav.open .nav-links{
+      display:flex;flex-direction:column;gap:0;
+      position:absolute;top:100%;left:0;right:0;
+      background:var(--ivory);padding:10px 32px 24px;
+      border-bottom:1px solid rgba(59,15,31,.1);
+    }
+    nav.open .nav-links a{padding:12px 0;border-bottom:1px solid rgba(59,15,31,.06);}
+    .top-strip .wrap{font-size:.7rem;justify-content:center;text-align:center;}
+    .top-strip .socials{display:none;}
+    .hero-stats{gap:24px;}
+    .gallery-grid{grid-template-columns:repeat(3,1fr);grid-auto-rows:96px;}
+    .g-item:nth-child(1),.g-item:nth-child(4){grid-column:span 2;grid-row:span 1;}
+    .foot-grid{grid-template-columns:1fr;gap:32px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="top-strip">
+  <div class="wrap">
+    <a href="https://wa.me/919978996344" target="_blank" rel="noopener">📞 +91 99789 96344 · Message us on WhatsApp</a>
+    <div class="socials">
+      <a href="https://www.instagram.com/noshasstudio/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/noshastudio/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </div>
+</div>
+
+<header id="siteHeader">
+  <div class="wrap">
+    <nav id="mainNav">
+      <a href="#top" class="logo">Nosha <em>Studio</em></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Visit Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="#visit" class="btn btn-outline-dark">Find the store</a>
+        <a href="https://wa.me/919978996344" target="_blank" rel="noopener" class="btn btn-primary">WhatsApp us</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="eyebrow">Vadodara &middot; Ethnic &amp; Indo-Western Wear</span>
+        <h1>A wardrobe drapes <i>you</i>, before it drapes fabric.</h1>
+        <p class="lead">Nosha Studio curates sarees, indo-western sets and bridal edits for the woman who wants her city and her culture to fit in the same silhouette. Come in for a fitting, leave with a story.</p>
+        <div class="hero-actions">
+          <a href="#collections" class="btn btn-gold">Explore Collections</a>
+          <a href="https://wa.me/919978996344" target="_blank" rel="noopener" class="btn btn-outline">Book a Styling Session</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4.4 / 5</strong><span>Justdial rating</span></div>
+          <div><strong>1,800+</strong><span>Instagram family</span></div>
+          <div><strong>10+ yrs</strong><span>Personal styling</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-frame">
+          <img src="https://images.unsplash.com/photo-1717835806988-3739f9e55926?auto=format&amp;fit=crop&amp;w=900&amp;h=1125&amp;q=80" alt="Model draped in an elegant red and gold saree with fine jewellery" loading="lazy">
+        </div>
+        <div class="hero-badge">Every piece checked for fabric, fall &amp; fit before it reaches you</div>
+      </div>
+    </div>
+  </section>
+  <div class="zari-border on-maroon" aria-hidden="true"></div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Handpicked Sarees</span><span>&#10022;</span>
+      <span>Indo-Western Edits</span><span>&#10022;</span>
+      <span>Festive Kurta Sets</span><span>&#10022;</span>
+      <span>Bridal Consultations</span><span>&#10022;</span>
+      <span>Custom Fittings</span><span>&#10022;</span>
+      <span>Handpicked Sarees</span><span>&#10022;</span>
+      <span>Indo-Western Edits</span><span>&#10022;</span>
+      <span>Festive Kurta Sets</span><span>&#10022;</span>
+      <span>Bridal Consultations</span><span>&#10022;</span>
+      <span>Custom Fittings</span><span>&#10022;</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="about-visual reveal">
+        <div class="ring" aria-hidden="true"></div>
+        <img src="https://images.unsplash.com/photo-1717585679395-bbe39b5fb6bc?auto=format&amp;fit=crop&amp;w=800&amp;h=840&amp;q=80" alt="A curated pile of ethnic fabrics ready for styling at the studio" loading="lazy">
+      </div>
+      <div class="about-copy reveal">
+        <span class="eyebrow">Our Story</span>
+        <h2>A studio built around <i>you</i>, not a rack</h2>
+        <p>Nosha Studio started as a small styling room in Ellorapark with one idea: shopping for ethnic wear should feel like a conversation, not a search. Every visit is a personalised session &mdash; we talk about the occasion, the silhouette you're comfortable in, and the colours that suit your skin before we open a single almirah.</p>
+        <p>Today we're a home for the urban woman who moves between boardrooms and baraats &mdash; sarees for the traditionalist, indo-western sets for the modernist, and bridal edits for the once-in-a-lifetime moment.</p>
+        <ul class="about-list">
+          <li>One-on-one styling appointments, in-store or over video call</li>
+          <li>Hand-picked sarees, kurta sets &amp; indo-western fits, refreshed weekly</li>
+          <li>Alterations &amp; custom fittings done in-house</li>
+          <li>Bridal &amp; festive edits curated on request</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <div class="zari-border on-ivory" aria-hidden="true"></div>
+
+  <!-- COLLECTIONS -->
+  <section class="collections" id="collections">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">What We Curate</span>
+        <h2>Four wardrobes, one address</h2>
+        <p>Each collection is styled and restocked in-house — browse in-store on Atmajyoti Ashram Road, or ask us to shortlist over WhatsApp.</p>
+      </div>
+      <div class="collection-grid">
+        <div class="c-card reveal">
+          <img src="https://images.unsplash.com/photo-1745482036066-5d215ed6b910?auto=format&amp;fit=crop&amp;w=600&amp;h=800&amp;q=80" alt="Woman draped in a traditional green saree, Gujarat" loading="lazy">
+          <div class="overlay"></div>
+          <div class="tag"><span class="eyebrow">01</span><h3>Sarees</h3></div>
+        </div>
+        <div class="c-card reveal">
+          <img src="https://images.unsplash.com/photo-1610189012906-4c0aa9b9781e?auto=format&amp;fit=crop&amp;w=600&amp;h=800&amp;q=80" alt="Woman in a contemporary blue and yellow fusion sari dress" loading="lazy">
+          <div class="overlay"></div>
+          <div class="tag"><span class="eyebrow">02</span><h3>Indo-Western</h3></div>
+        </div>
+        <div class="c-card reveal">
+          <img src="https://images.unsplash.com/photo-1743229995505-d6374996df1c?auto=format&amp;fit=crop&amp;w=600&amp;h=800&amp;q=80" alt="Hand-embroidered kurta set in festive colours" loading="lazy">
+          <div class="overlay"></div>
+          <div class="tag"><span class="eyebrow">03</span><h3>Kurta Sets</h3></div>
+        </div>
+        <div class="c-card reveal">
+          <img src="https://images.unsplash.com/photo-1769500804057-ca1391bf4617?auto=format&amp;fit=crop&amp;w=600&amp;h=800&amp;q=80" alt="Bridal red and gold saree with traditional jewellery" loading="lazy">
+          <div class="overlay"></div>
+          <div class="tag"><span class="eyebrow">04</span><h3>Bridal Edit</h3></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">From the Studio Floor</span>
+        <h2>Straight off @noshasstudio</h2>
+        <p>New drops go up on Instagram first. Follow along, or come try them on before they sell out.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="g-item reveal"><img src="https://images.unsplash.com/photo-1692992193981-d3d92fabd9cb?auto=format&amp;fit=crop&amp;w=700&amp;h=700&amp;q=80" alt="A beautiful woman styled in a colourful sari" loading="lazy"><a class="ig-mark" href="https://www.instagram.com/noshasstudio/" target="_blank" rel="noopener" aria-label="View on Instagram"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FBF4E8" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a></div>
+        <div class="g-item reveal"><img src="https://images.unsplash.com/photo-1616756141603-6d37d5cde2a2?auto=format&amp;fit=crop&amp;w=400&amp;h=400&amp;q=80" alt="Gold and silver beaded bracelet, styling accessory" loading="lazy"><a class="ig-mark" href="https://www.instagram.com/noshasstudio/" target="_blank" rel="noopener" aria-label="View on Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FBF4E8" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a></div>
+        <div class="g-item reveal"><img src="https://images.unsplash.com/photo-1610189013429-a703f4b245cf?auto=format&amp;fit=crop&amp;w=400&amp;h=400&amp;q=80" alt="Woman in a blue and yellow sari dress" loading="lazy"><a class="ig-mark" href="https://www.instagram.com/noshasstudio/" target="_blank" rel="noopener" aria-label="View on Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FBF4E8" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a></div>
+        <div class="g-item reveal"><img src="https://images.unsplash.com/photo-1619516388835-2b60acc4049e?auto=format&amp;fit=crop&amp;w=700&amp;h=700&amp;q=80" alt="Woman in a red and white sari standing near green trees" loading="lazy"><a class="ig-mark" href="https://www.instagram.com/noshasstudio/" target="_blank" rel="noopener" aria-label="View on Instagram"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FBF4E8" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a></div>
+        <div class="g-item reveal"><img src="https://images.unsplash.com/photo-1676696706907-0e04665b80bd?auto=format&amp;fit=crop&amp;w=400&amp;h=400&amp;q=80" alt="Close-up of teal-coloured fabric texture" loading="lazy"><a class="ig-mark" href="https://www.instagram.com/noshasstudio/" target="_blank" rel="noopener" aria-label="View on Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FBF4E8" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a></div>
+        <div class="g-item reveal"><img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&amp;fit=crop&amp;w=400&amp;h=400&amp;q=80" alt="Woman in a red and blue sari dress" loading="lazy"><a class="ig-mark" href="https://www.instagram.com/noshasstudio/" target="_blank" rel="noopener" aria-label="View on Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FBF4E8" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a></div>
+      </div>
+      <div class="gallery-foot">
+        <a href="https://www.instagram.com/noshasstudio/" target="_blank" rel="noopener" class="btn btn-outline-dark">Follow @noshasstudio</a>
+      </div>
+    </div>
+  </section>
+  <div class="zari-border on-ivory" aria-hidden="true"></div>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="reviews">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow" style="color:var(--gold-light)">Kind Words</span>
+        <h2>What our regulars say</h2>
+      </div>
+      <div class="t-track">
+        <div class="t-slide active">
+          <p>"They actually listen before they suggest anything &mdash; I walked in for one saree and walked out knowing exactly what suits my skin tone."</p>
+          <div class="who">Priya M., Alkapuri</div>
+        </div>
+        <div class="t-slide">
+          <p>"Got my sister's trousseau shortlisted over three video calls before we even visited. The fittings were spot on."</p>
+          <div class="who">Kavita S., Gotri</div>
+        </div>
+        <div class="t-slide">
+          <p>"My go-to for last-minute wedding season outfits. The indo-western sets travel well and never look overdone."</p>
+          <div class="who">Ritika D., Sama Road</div>
+        </div>
+      </div>
+      <div class="t-dots" id="tDots"></div>
+      <div class="rating-badge">&#9733; <strong>4.4 / 5</strong> &nbsp;on Justdial, from verified customers</div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="visit" id="visit">
+    <div class="wrap">
+      <div class="visit-info reveal">
+        <span class="eyebrow">Visit The Studio</span>
+        <h2>Come try it on, we'll hold the mirror</h2>
+        <div class="info-row">
+          <div class="ic">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg>
+          </div>
+          <div>
+            <h4>Address</h4>
+            <p>GF-8/9, Shreemad, Nr. Tejas Vidhyalay, Atmajyoti Ashram Road, Ellorapark, Subhanpura, Vadodara &ndash; 390023, Gujarat</p>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="ic">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v4a2 2 0 0 1-2 2C9.4 21 3 14.6 3 6a2 2 0 0 1 1-2z"/></svg>
+          </div>
+          <div>
+            <h4>Call &amp; WhatsApp</h4>
+            <a href="tel:+919978996344">+91 99789 96344</a>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="ic">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>
+          </div>
+          <div>
+            <h4>Studio Hours</h4>
+            <p>Mon &ndash; Sat, 11:00 AM &ndash; 8:30 PM &middot; Sunday by appointment</p>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="ic">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+          </div>
+          <div>
+            <h4>Socials</h4>
+            <p><a href="https://www.instagram.com/noshasstudio/" target="_blank" rel="noopener">@noshasstudio</a> on Instagram &middot; <a href="https://www.facebook.com/noshastudio/" target="_blank" rel="noopener">Nosha's Studio</a> on Facebook</p>
+          </div>
+        </div>
+      </div>
+      <iframe class="map-frame reveal" title="Nosha Studio location map" loading="lazy"
+        src="https://www.google.com/maps?q=Nosha%20Studio%2C%20Atmajyoti%20Ashram%20Road%2C%20Ellorapark%2C%20Subhanpura%2C%20Vadodara&output=embed">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section class="contact-form" id="contact">
+    <div class="wrap">
+      <form class="form-shell reveal" id="enquiryForm" novalidate>
+        <h2>Plan your visit or styling call</h2>
+        <p class="sub">Tell us the occasion and we'll shortlist pieces before you arrive &mdash; or reply with a lookbook over WhatsApp.</p>
+
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+          <small class="err" id="err-name"></small>
+        </div>
+        <div class="field">
+          <label for="phone">Phone / WhatsApp number</label>
+          <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" required>
+          <small class="err" id="err-phone"></small>
+        </div>
+        <div class="field">
+          <label for="interest">I'm interested in</label>
+          <select id="interest" name="interest" required>
+            <option value="" disabled selected>Choose a category</option>
+            <option>Sarees</option>
+            <option>Indo-Western</option>
+            <option>Kurta Sets</option>
+            <option>Bridal Edit</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="date">Preferred visit date</label>
+          <input type="date" id="date" name="date">
+        </div>
+        <div class="field full">
+          <label for="message">Occasion / details</label>
+          <textarea id="message" name="message" placeholder="Tell us the occasion, colours you love, or a budget range"></textarea>
+        </div>
+        <div class="form-submit">
+          <button type="submit" class="btn btn-primary">Send enquiry</button>
+          <span class="form-note">Or skip the form &mdash; <a href="https://wa.me/919978996344" target="_blank" rel="noopener" style="color:var(--rose);font-weight:600;">message us directly on WhatsApp</a></span>
+        </div>
+        <div id="formStatus" role="status"></div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">Nosha Studio</div>
+        <p>A personalised shopping experience for sarees, indo-western wear and bridal edits &mdash; styled for the urban woman, out of a studio in Ellorapark, Vadodara.</p>
+        <div class="foot-social">
+          <a href="https://www.instagram.com/noshasstudio/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+          </a>
+          <a href="https://www.facebook.com/noshastudio/" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 8h-2a2 2 0 0 0-2 2v3H9v3h2v6h3v-6h2.2l.8-3H14v-2c0-.6.4-1 1-1h2z"/></svg>
+          </a>
+          <a href="https://wa.me/919978996344" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v4a2 2 0 0 1-2 2C9.4 21 3 14.6 3 6a2 2 0 0 1 1-2z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <ul class="foot-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Collections</h5>
+        <ul class="foot-links">
+          <li><a href="#collections">Sarees</a></li>
+          <li><a href="#collections">Indo-Western</a></li>
+          <li><a href="#collections">Kurta Sets</a></li>
+          <li><a href="#collections">Bridal Edit</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Get in Touch</h5>
+        <ul class="foot-links">
+          <li>GF-8/9, Shreemad, Atmajyoti Ashram Road, Ellorapark, Vadodara &ndash; 390023</li>
+          <li><a href="tel:+919978996344">+91 99789 96344</a></li>
+          <li><a href="#contact">Send an enquiry</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; <span id="year"></span> Nosha Studio. All rights reserved.</span>
+      <span>Designed for the urban wardrobe &middot; Vadodara, Gujarat</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<script>
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Header shrink shadow
+  const header = document.getElementById('siteHeader');
+  const toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 10);
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+  toTop.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+
+  // Mobile nav
+  const nav = document.getElementById('mainNav');
+  const menuToggle = document.getElementById('menuToggle');
+  menuToggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open);
+  });
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    a.addEventListener('click', () => nav.classList.remove('open'));
+  });
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.15 });
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('in'));
+  }
+
+  // Testimonial slider
+  const slides = document.querySelectorAll('.t-slide');
+  const dotsWrap = document.getElementById('tDots');
+  let tIndex = 0, tTimer;
+  slides.forEach((_, i) => {
+    const d = document.createElement('button');
+    if (i === 0) d.classList.add('active');
+    d.setAttribute('aria-label', 'Show testimonial ' + (i + 1));
+    d.addEventListener('click', () => showSlide(i, true));
+    dotsWrap.appendChild(d);
+  });
+  function showSlide(i, manual) {
+    slides[tIndex].classList.remove('active');
+    dotsWrap.children[tIndex].classList.remove('active');
+    tIndex = i;
+    slides[tIndex].classList.add('active');
+    dotsWrap.children[tIndex].classList.add('active');
+    if (manual) { clearInterval(tTimer); startAuto(); }
+  }
+  function startAuto() {
+    tTimer = setInterval(() => showSlide((tIndex + 1) % slides.length), 5000);
+  }
+  startAuto();
+
+  // Contact form validation (client-side demo — no backend wired up)
+  const form = document.getElementById('enquiryForm');
+  const status = document.getElementById('formStatus');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    let valid = true;
+    const name = document.getElementById('name');
+    const phone = document.getElementById('phone');
+    const errName = document.getElementById('err-name');
+    const errPhone = document.getElementById('err-phone');
+    errName.textContent = ''; errPhone.textContent = '';
+
+    if (name.value.trim().length < 2) {
+      errName.textContent = 'Please enter your name.'; valid = false;
+    }
+    const phoneDigits = phone.value.replace(/\D/g, '');
+    if (phoneDigits.length !== 10) {
+      errPhone.textContent = 'Enter a valid 10-digit number.'; valid = false;
+    }
+    if (!valid) return;
+
+    status.textContent = 'Thank you, ' + name.value.trim() + '! We\'ve noted your enquiry and will reach out on WhatsApp/call shortly.';
+    status.classList.add('show');
+    form.reset();
+  });
+</script>
+
+</body>
+</html>
